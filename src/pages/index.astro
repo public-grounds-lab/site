@@ -1,0 +1,311 @@
+
+---
+const title = "Public Grounds Lab";
+const description =
+  "Open knowledge, open methods and practical tools for caring for the places we share.";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={description} />
+    <title>{title} — Open knowledge. Open methods. Practical tools.</title>
+  </head>
+
+  <body>
+    <header>
+      <a class="brand" href="/">PUBLIC GROUNDS LAB</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#focus">What we explore</a>
+        <a href="#approach">Our approach</a>
+        <a href="#participate">Participate</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">AN INDEPENDENT OPEN INITIATIVE</p>
+        <h1>Better ways to care<br />for the places we share.</h1>
+        <p class="subtitle">
+          Open knowledge. Open methods. Practical tools.
+        </p>
+        <p class="intro">
+          Public Grounds Lab explores how data, operations research,
+          optimization and artificial intelligence can help communities
+          care for parks, trees, trails, watersheds and other living landscapes.
+        </p>
+        <a class="primary-link" href="#focus">Explore our work <span>→</span></a>
+      </section>
+
+      <section class="focus" id="focus">
+        <p class="eyebrow">THE QUESTIONS THAT MATTER</p>
+        <h2>Grounded in real-world challenges.</h2>
+        <div class="focus-grid">
+          <article>
+            <span>01</span>
+            <h3>Living landscapes</h3>
+            <p>How can communities better care for trees, parks, trails, watersheds and conservation lands?</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Public services</h3>
+            <p>How can better information and thoughtfully designed technology make local services work better?</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Better decisions</h3>
+            <p>How can evidence, optimization and transparent trade-offs improve the use of limited public resources?</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="approach" id="approach">
+        <p class="eyebrow">HOW WE WORK</p>
+        <h2>Research openly. Build collaboratively.</h2>
+        <p>
+          We investigate practical problems, examine evidence, develop
+          transparent methods and publish tools that others can inspect,
+          adapt and improve.
+        </p>
+        <p>
+          Our work brings together public knowledge, operations research,
+          data, software and AI — with human judgment and real-world
+          validation at the center.
+        </p>
+      </section>
+
+      <section class="participate" id="participate">
+        <p class="eyebrow">AN OPEN INVITATION</p>
+        <h2>There is room to contribute.</h2>
+        <p>
+          Practitioners, researchers, community organizations, students
+          and developers can all help identify problems, challenge
+          assumptions, share knowledge and test practical ideas.
+        </p>
+        <a class="primary-link" href="https://github.com/public-grounds-lab">
+          Find us on GitHub <span>→</span>
+        </a>
+      </section>
+
+      <section class="about" id="about">
+        <p class="eyebrow">ABOUT PUBLIC GROUNDS LAB</p>
+        <p>
+          An independent, open initiative. We use AI to assist research,
+          synthesis and development, but AI-generated material is not
+          assumed to be correct. Human review, corrections and field
+          experience are essential to the work.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>PUBLIC GROUNDS LAB</span>
+      <span>Discover publicly. Research openly. Build collaboratively.</span>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :global(*) {
+    box-sizing: border-box;
+  }
+
+  :global(html) {
+    scroll-behavior: smooth;
+  }
+
+  :global(body) {
+    margin: 0;
+    background: #f7f7f2;
+    color: #26352d;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+  }
+
+  header {
+    max-width: 1180px;
+    margin: auto;
+    padding: 28px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .brand {
+    color: #26352d;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+  }
+
+  nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: #59665d;
+    font-size: 13px;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    color: #a45d37;
+  }
+
+  main {
+    max-width: 1180px;
+    margin: auto;
+    padding: 0 32px;
+  }
+
+  .hero {
+    padding: 125px 0 135px;
+    max-width: 850px;
+  }
+
+  .eyebrow {
+    color: #9b6945;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+  }
+
+  h1 {
+    margin: 25px 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 400;
+    letter-spacing: -2px;
+    line-height: 1.08;
+  }
+
+  .subtitle {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    color: #66756a;
+  }
+
+  .intro {
+    max-width: 650px;
+    margin: 25px 0 32px;
+    color: #59665d;
+    font-size: 17px;
+  }
+
+  .primary-link {
+    display: inline-block;
+    padding: 13px 19px;
+    background: #344b3c;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .primary-link span {
+    padding-left: 12px;
+  }
+
+  .focus {
+    border-top: 1px solid #d9ddd4;
+    padding: 85px 0;
+  }
+
+  h2 {
+    margin: 15px 0 45px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .focus-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+  }
+
+  .focus-grid article {
+    border-top: 2px solid #9b6945;
+    padding-top: 18px;
+  }
+
+  .focus-grid article > span {
+    color: #9b6945;
+    font-size: 12px;
+  }
+
+  h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  .focus-grid article p,
+  .approach > p:not(.eyebrow),
+  .participate > p:not(.eyebrow) {
+    color: #657168;
+    font-size: 15px;
+  }
+
+  .approach,
+  .participate {
+    border-top: 1px solid #d9ddd4;
+    padding: 85px 0;
+    max-width: 750px;
+  }
+
+  .approach > p:not(.eyebrow),
+  .participate > p:not(.eyebrow) {
+    margin-bottom: 25px;
+  }
+
+  .about {
+    border-top: 1px solid #d9ddd4;
+    padding: 45px 0 70px;
+    max-width: 750px;
+    color: #657168;
+    font-size: 14px;
+  }
+
+  footer {
+    border-top: 1px solid #d9ddd4;
+    padding: 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: #718076;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  @media (max-width: 700px) {
+    header {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    nav {
+      gap: 15px;
+    }
+
+    .hero {
+      padding: 80px 0;
+    }
+
+    .focus-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+
+    footer {
+      flex-direction: column;
+    }
+  }
+</style>
