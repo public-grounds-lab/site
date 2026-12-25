@@ -1,22 +1,28 @@
 
 ---
-const title = "Public Grounds Lab";
+const title = "Public Grounds Lab — Stronger communities. Smarter public services.";
 const description =
-  "Open knowledge, open methods and practical tools for caring for the places we share.";
+  "An independent initiative exploring how data, AI, operations research and decision science can help communities and public institutions address practical challenges.";
 ---
 
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
-    <title>{title} — Open knowledge. Open methods. Practical tools.</title>
+    <meta name="theme-color" content="#f7f7f2" />
+    <title>{title}</title>
   </head>
 
   <body>
-    <header>
-      <a class="brand" href="/">PUBLIC GROUNDS LAB</a>
-      <nav>
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Public Grounds Lab home">
+        <span class="wordmark-name">PUBLIC GROUNDS LAB</span>
+        <span class="wordmark-caption">Open knowledge. Open methods. Practical tools.</span>
+      </a>
+
+      <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#focus">What we explore</a>
         <a href="#approach">Our approach</a>
@@ -26,286 +32,588 @@ const description =
 
     <main>
       <section class="hero">
-        <p class="eyebrow">AN INDEPENDENT OPEN INITIATIVE</p>
-        <h1>Better ways to care<br />for the places we share.</h1>
-        <p class="subtitle">
-          Open knowledge. Open methods. Practical tools.
+        <p class="eyebrow">An independent public-interest initiative</p>
+
+        <h1>Stronger communities.<br />Smarter public services.</h1>
+
+        <p class="hero-description">
+          Public Grounds Lab explores how data, artificial intelligence,
+          operations research and decision science can help communities and
+          public institutions address practical challenges, improve public
+          services and make better use of the resources we share.
         </p>
-        <p class="intro">
-          Public Grounds Lab explores how data, operations research,
-          optimization and artificial intelligence can help communities
-          care for parks, trees, trails, watersheds and other living landscapes.
-        </p>
-        <a class="primary-link" href="#focus">Explore our work <span>→</span></a>
+
+        <div class="hero-links">
+          <a class="primary-link" href="#focus">Explore our work <span>→</span></a>
+          <a class="secondary-link" href="#participate">Get involved</a>
+        </div>
       </section>
 
-      <section class="focus" id="focus">
-        <p class="eyebrow">THE QUESTIONS THAT MATTER</p>
-        <h2>Grounded in real-world challenges.</h2>
+      <section class="intro section-rule" id="about">
+        <div class="section-label">Why we exist</div>
+        <div class="intro-content">
+          <h2>Better public outcomes begin with better ways of thinking and working.</h2>
+          <p>
+            Communities and public institutions face complex decisions,
+            constrained resources and growing expectations. Many challenges
+            cannot be solved by technology alone. They require a clear
+            understanding of the problem, sound evidence, thoughtful design
+            and practical tools.
+          </p>
+          <p>
+            Public Grounds Lab is an independent initiative to explore those
+            challenges, learn what works and share useful knowledge openly.
+          </p>
+        </div>
+      </section>
+
+      <section class="focus section-rule" id="focus">
+        <div class="section-heading">
+          <div class="section-label">What we explore</div>
+          <h2>Three connected areas of work.</h2>
+          <p>
+            From the delivery of everyday public services to long-term
+            community decisions and the stewardship of shared resources.
+          </p>
+        </div>
+
         <div class="focus-grid">
-          <article>
-            <span>01</span>
-            <h3>Living landscapes</h3>
-            <p>How can communities better care for trees, parks, trails, watersheds and conservation lands?</p>
+          <article class="focus-card">
+            <span class="card-number">01</span>
+            <h3>Civic services</h3>
+            <p>
+              Making public services easier to understand, access and deliver.
+              Exploring practical ways to improve the experience of residents
+              and the work of public servants.
+            </p>
+            <p class="examples">
+              Service navigation · Public information · Permitting ·
+              Administrative workflows
+            </p>
           </article>
-          <article>
-            <span>02</span>
-            <h3>Public services</h3>
-            <p>How can better information and thoughtfully designed technology make local services work better?</p>
+
+          <article class="focus-card">
+            <span class="card-number">02</span>
+            <h3>Community decisions</h3>
+            <p>
+              Helping public institutions navigate choices, priorities and
+              trade-offs through evidence, modeling and decision science.
+            </p>
+            <p class="examples">
+              Capital planning · Budget scenarios · Net-zero roadmaps ·
+              Resource allocation
+            </p>
           </article>
-          <article>
-            <span>03</span>
-            <h3>Better decisions</h3>
-            <p>How can evidence, optimization and transparent trade-offs improve the use of limited public resources?</p>
+
+          <article class="focus-card">
+            <span class="card-number">03</span>
+            <h3>Shared resources</h3>
+            <p>
+              Improving how communities understand, manage and care for the
+              resources and systems they depend on.
+            </p>
+            <p class="examples">
+              Public infrastructure · Energy · Water · Parks and natural
+              resources · Public assets
+            </p>
           </article>
         </div>
       </section>
 
-      <section class="approach" id="approach">
-        <p class="eyebrow">HOW WE WORK</p>
-        <h2>Research openly. Build collaboratively.</h2>
-        <p>
-          We investigate practical problems, examine evidence, develop
-          transparent methods and publish tools that others can inspect,
-          adapt and improve.
-        </p>
-        <p>
-          Our work brings together public knowledge, operations research,
-          data, software and AI — with human judgment and real-world
-          validation at the center.
-        </p>
+      <section class="approach section-rule" id="approach">
+        <div class="section-label">How we work</div>
+
+        <div class="approach-content">
+          <h2>Investigate. Experiment. Evaluate. Share.</h2>
+          <p>
+            We start with real problems, not predetermined technologies.
+            We examine the evidence, understand the people and systems
+            involved, and explore approaches that are appropriate to the
+            challenge.
+          </p>
+
+          <div class="process-grid">
+            <div>
+              <span>01</span>
+              <h3>Discover</h3>
+              <p>Understand the problem, context and people affected.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <h3>Design</h3>
+              <p>Develop practical approaches grounded in evidence.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <h3>Experiment</h3>
+              <p>Build, test and evaluate methods and tools.</p>
+            </div>
+            <div>
+              <span>04</span>
+              <h3>Share</h3>
+              <p>Publish what works, what doesn't and what others can reuse.</p>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section class="participate" id="participate">
-        <p class="eyebrow">AN OPEN INVITATION</p>
-        <h2>There is room to contribute.</h2>
-        <p>
-          Practitioners, researchers, community organizations, students
-          and developers can all help identify problems, challenge
-          assumptions, share knowledge and test practical ideas.
-        </p>
-        <a class="primary-link" href="https://github.com/public-grounds-lab">
-          Find us on GitHub <span>→</span>
-        </a>
+      <section class="principles section-rule">
+        <div class="section-label">What guides us</div>
+        <div class="principles-content">
+          <h2>Technology in service of public value.</h2>
+          <div class="principles-grid">
+            <div>
+              <h3>People first</h3>
+              <p>Better technology should make life easier for people, not create new barriers.</p>
+            </div>
+            <div>
+              <h3>Evidence over claims</h3>
+              <p>Ideas should be tested against real needs, measurable outcomes and honest evaluation.</p>
+            </div>
+            <div>
+              <h3>Open by design</h3>
+              <p>Share knowledge, methods and reusable tools so others can learn and build upon them.</p>
+            </div>
+            <div>
+              <h3>Human accountability</h3>
+              <p>Technology can inform decisions, but people remain responsible for consequential choices.</p>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section class="about" id="about">
-        <p class="eyebrow">ABOUT PUBLIC GROUNDS LAB</p>
-        <p>
-          An independent, open initiative. We use AI to assist research,
-          synthesis and development, but AI-generated material is not
-          assumed to be correct. Human review, corrections and field
-          experience are essential to the work.
-        </p>
+      <section class="participate section-rule" id="participate">
+        <div class="section-label">Take part</div>
+        <div class="participate-content">
+          <h2>Good ideas can come from anywhere.</h2>
+          <p>
+            Public challenges benefit from different perspectives. We welcome
+            public officials, researchers, practitioners, technologists and
+            community members interested in exploring problems, contributing
+            knowledge, testing ideas and building useful tools.
+          </p>
+          <a
+            class="primary-link"
+            href="https://github.com/public-grounds-lab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore our work on GitHub <span>↗</span>
+          </a>
+        </div>
       </section>
     </main>
 
     <footer>
-      <span>PUBLIC GROUNDS LAB</span>
-      <span>Discover publicly. Research openly. Build collaboratively.</span>
+      <div class="footer-brand">PUBLIC GROUNDS LAB</div>
+      <p>Open knowledge. Open methods. Practical tools.</p>
+      <p class="footer-note">
+        An independent initiative for better public outcomes.
+      </p>
+      <a href="https://github.com/public-grounds-lab" target="_blank" rel="noopener noreferrer">
+        GitHub ↗
+      </a>
     </footer>
   </body>
 </html>
 
 <style>
-  :global(*) {
+  :root {
+    color-scheme: light;
+    --paper: #f7f7f2;
+    --ink: #26352d;
+    --muted: #68736b;
+    --line: #dcded5;
+    --accent: #9b6945;
+    --soft: #eeefe8;
+  }
+
+  * {
     box-sizing: border-box;
   }
 
-  :global(html) {
+  html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
   }
 
-  :global(body) {
+  body {
     margin: 0;
-    background: #f7f7f2;
-    color: #26352d;
+    background: var(--paper);
+    color: var(--ink);
     font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.7;
+    line-height: 1.65;
   }
 
-  header {
-    max-width: 1180px;
-    margin: auto;
-    padding: 28px 32px;
+  a {
+    color: inherit;
+  }
+
+  .site-header {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 30px 40px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
+    gap: 32px;
+    border-bottom: 1px solid var(--line);
   }
 
-  .brand {
-    color: #26352d;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 2px;
+  .wordmark {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
     text-decoration: none;
+  }
+
+  .wordmark-name,
+  .footer-brand {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+  }
+
+  .wordmark-caption {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.025em;
   }
 
   nav {
     display: flex;
-    gap: 28px;
-    flex-wrap: wrap;
+    gap: 27px;
+    align-items: center;
   }
 
   nav a {
-    color: #59665d;
-    font-size: 13px;
+    font-size: 12px;
     text-decoration: none;
+    color: var(--muted);
+    transition: color 0.2s ease;
   }
 
-  nav a:hover {
-    color: #a45d37;
-  }
-
-  main {
-    max-width: 1180px;
-    margin: auto;
-    padding: 0 32px;
+  nav a:hover,
+  footer a:hover {
+    color: var(--accent);
   }
 
   .hero {
-    padding: 125px 0 135px;
-    max-width: 850px;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 112px 40px 120px;
   }
 
-  .eyebrow {
-    color: #9b6945;
+  .eyebrow,
+  .section-label {
+    color: var(--accent);
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 2.2px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    line-height: 1.15;
   }
 
   h1 {
-    margin: 25px 0;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(48px, 7vw, 82px);
-    font-weight: 400;
-    letter-spacing: -2px;
-    line-height: 1.08;
+    max-width: 850px;
+    margin: 25px 0 27px;
+    font-size: clamp(44px, 6.4vw, 76px);
+    letter-spacing: -0.045em;
   }
 
-  .subtitle {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 22px;
-    color: #66756a;
+  .hero-description {
+    max-width: 690px;
+    color: #58645b;
+    font-size: 18px;
+    line-height: 1.75;
   }
 
-  .intro {
-    max-width: 650px;
-    margin: 25px 0 32px;
-    color: #59665d;
-    font-size: 17px;
+  .hero-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 38px;
+  }
+
+  .primary-link,
+  .secondary-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
   }
 
   .primary-link {
-    display: inline-block;
-    padding: 13px 19px;
-    background: #344b3c;
+    padding: 13px 18px;
+    background: var(--ink);
     color: white;
-    text-decoration: none;
-    font-size: 14px;
+    transition: background 0.2s ease;
   }
 
-  .primary-link span {
-    padding-left: 12px;
+  .primary-link:hover {
+    background: #405448;
+  }
+
+  .secondary-link {
+    color: var(--ink);
+    border-bottom: 1px solid var(--accent);
+    padding: 10px 0;
+  }
+
+  .section-rule {
+    border-top: 1px solid var(--line);
+  }
+
+  .intro,
+  .focus,
+  .approach,
+  .principles,
+  .participate {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 82px 40px;
+  }
+
+  .intro,
+  .approach,
+  .principles,
+  .participate {
+    display: grid;
+    grid-template-columns: 0.75fr 2fr;
+    gap: 55px;
+  }
+
+  .intro h2,
+  .section-heading h2,
+  .approach h2,
+  .principles h2,
+  .participate h2 {
+    margin: 0 0 22px;
+    font-size: clamp(30px, 3.5vw, 43px);
+    letter-spacing: -0.025em;
+  }
+
+  .intro-content p,
+  .approach-content > p,
+  .participate-content > p {
+    max-width: 690px;
+    color: var(--muted);
+    font-size: 15px;
   }
 
   .focus {
-    border-top: 1px solid #d9ddd4;
-    padding: 85px 0;
+    padding-top: 86px;
+    padding-bottom: 95px;
   }
 
-  h2 {
-    margin: 15px 0 45px;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(32px, 4vw, 48px);
-    font-weight: 400;
-    line-height: 1.2;
+  .section-heading {
+    max-width: 650px;
+    margin-bottom: 42px;
+  }
+
+  .section-heading .section-label {
+    margin-bottom: 22px;
+  }
+
+  .section-heading > p {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 15px;
   }
 
   .focus-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 45px;
+    gap: 18px;
   }
 
-  .focus-grid article {
-    border-top: 2px solid #9b6945;
-    padding-top: 18px;
+  .focus-card {
+    min-height: 310px;
+    padding: 28px;
+    background: var(--soft);
+    border-top: 2px solid var(--accent);
   }
 
-  .focus-grid article > span {
-    color: #9b6945;
-    font-size: 12px;
+  .card-number,
+  .process-grid span {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
   }
 
-  h3 {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 24px;
-    font-weight: 400;
+  .focus-card h3 {
+    margin: 25px 0 15px;
+    font-size: 27px;
   }
 
-  .focus-grid article p,
-  .approach > p:not(.eyebrow),
-  .participate > p:not(.eyebrow) {
-    color: #657168;
-    font-size: 15px;
-  }
-
-  .approach,
-  .participate {
-    border-top: 1px solid #d9ddd4;
-    padding: 85px 0;
-    max-width: 750px;
-  }
-
-  .approach > p:not(.eyebrow),
-  .participate > p:not(.eyebrow) {
-    margin-bottom: 25px;
-  }
-
-  .about {
-    border-top: 1px solid #d9ddd4;
-    padding: 45px 0 70px;
-    max-width: 750px;
-    color: #657168;
+  .focus-card p {
+    color: var(--muted);
     font-size: 14px;
   }
 
-  footer {
-    border-top: 1px solid #d9ddd4;
-    padding: 28px 32px;
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    flex-wrap: wrap;
-    color: #718076;
-    font-size: 11px;
-    letter-spacing: 1px;
+  .focus-card .examples {
+    margin-top: 24px;
+    padding-top: 17px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    line-height: 1.8;
   }
 
-  @media (max-width: 700px) {
-    header {
+  .approach-content > p {
+    margin-bottom: 40px;
+  }
+
+  .process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .process-grid > div {
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+
+  .process-grid h3 {
+    margin: 15px 0 9px;
+    font-size: 21px;
+  }
+
+  .process-grid p {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .principles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 38px;
+  }
+
+  .principles-grid > div {
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+
+  .principles-grid h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+  }
+
+  .principles-grid p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .participate {
+    padding-bottom: 100px;
+  }
+
+  .participate-content > p {
+    margin-bottom: 28px;
+  }
+
+  footer {
+    padding: 38px 40px;
+    background: var(--ink);
+    color: #f7f7f2;
+    text-align: center;
+  }
+
+  footer p {
+    color: #c3cbc2;
+    font-size: 12px;
+  }
+
+  footer .footer-note {
+    margin-top: 24px;
+    color: #aeb9ae;
+    font-size: 11px;
+  }
+
+  footer a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #f7f7f2;
+    font-size: 12px;
+    text-decoration: none;
+  }
+
+  @media (max-width: 760px) {
+    .site-header {
       align-items: flex-start;
       flex-direction: column;
+      padding: 24px;
+      gap: 20px;
     }
 
     nav {
-      gap: 15px;
+      flex-wrap: wrap;
+      gap: 12px 22px;
     }
 
     .hero {
-      padding: 80px 0;
+      padding: 78px 24px 85px;
+    }
+
+    .hero-description {
+      font-size: 16px;
+    }
+
+    .intro,
+    .focus,
+    .approach,
+    .principles,
+    .participate {
+      padding: 62px 24px;
+    }
+
+    .intro,
+    .approach,
+    .principles,
+    .participate {
+      grid-template-columns: 1fr;
+      gap: 25px;
     }
 
     .focus-grid {
       grid-template-columns: 1fr;
-      gap: 30px;
+    }
+
+    .focus-card {
+      min-height: auto;
+    }
+
+    .process-grid {
+      grid-template-columns: repeat(2, 1fr);
     }
 
     footer {
+      padding: 35px 24px;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .hero-links {
+      align-items: flex-start;
       flex-direction: column;
+      gap: 14px;
+    }
+
+    .process-grid,
+    .principles-grid {
+      grid-template-columns: 1fr;
     }
   }
 </style>
